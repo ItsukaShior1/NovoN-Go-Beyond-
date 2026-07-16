@@ -1,0 +1,4 @@
+/* App-specific overrides (most styling in index.css) */
+#root {
+  height: 100vh;
+}
